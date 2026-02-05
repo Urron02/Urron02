@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Abhishek 👋<br>I’m a Computer Science undergraduate graduating in 2026 with a strong interest in data analytics. I enjoy working with SQL, Power BI, and Python to analyze data, build interactive dashboards, and turn insights into meaningful outcomes. I’m passionate about learning through hands-on projects and real-world datasets.<br><br>Data analytics enthusiast | CS undergraduate (2026) | SQL • Power BI • Python
+Hi, I’m Abhishek 👋<br>I’m a Computer Science undergraduate with a strong interest in data analytics. I enjoy working with SQL, Power BI, and Python to analyze data, build interactive dashboards, and turn insights into meaningful outcomes. I’m passionate about learning through hands-on projects and real-world datasets.<br><br>Data analytics enthusiast | CS undergraduate (2026) | SQL • Power BI • Python
 
 
 ## 🌐 Socials:
